@@ -1,7 +1,7 @@
 import { useNavigate } from 'react-router-dom';
 
 export default function Checkout() {
-  const navigate = null;
+  const navigate = useNavigate();
 
   function handleGoHome() {
     navigate('/');
